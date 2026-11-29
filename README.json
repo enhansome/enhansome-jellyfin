@@ -17,11 +17,11 @@
                 "id": 1009499810,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T22:55:19Z",
-                "open_issues": 12,
+                "last_commit": "2026-11-28T16:57:23Z",
+                "open_issues": 14,
                 "owner": "n00bcodr",
                 "repo": "Jellyfin-Enhanced",
-                "stars": 2084,
+                "stars": 2089,
                 "topics": [
                   "jellyfin",
                   "jellyfin-community-plugin",
@@ -96,7 +96,7 @@
                 "open_issues": 33,
                 "owner": "IAmParadox27",
                 "repo": "jellyfin-plugin-media-bar",
-                "stars": 516,
+                "stars": 518,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -310,7 +310,7 @@
                 "open_issues": 18,
                 "owner": "IAmParadox27",
                 "repo": "jellyfin-plugin-collection-sections",
-                "stars": 125,
+                "stars": 124,
                 "topics": [
                   "dotnet",
                   "home-sections-plugin",
@@ -447,7 +447,7 @@
                 "open_issues": 3,
                 "owner": "K3ntas",
                 "repo": "jellyfin-plugin-ratings",
-                "stars": 69,
+                "stars": 70,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -614,7 +614,7 @@
                 "open_issues": 0,
                 "owner": "WimWamWom",
                 "repo": "jellyfin-plugin-custom-logo",
-                "stars": 14,
+                "stars": 15,
                 "topics": [
                   "custom",
                   "design",
@@ -700,7 +700,7 @@
                 "open_issues": 3,
                 "owner": "jyourstone",
                 "repo": "jellyfin-smartlists-plugin",
-                "stars": 409,
+                "stars": 410,
                 "topics": [
                   "collections-manager",
                   "dynamic-collections",
@@ -728,7 +728,7 @@
                 "open_issues": 17,
                 "owner": "KeksBombe",
                 "repo": "jellyfin-plugin-auto-collections",
-                "stars": 320,
+                "stars": 321,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -749,7 +749,7 @@
                 "open_issues": 2,
                 "owner": "NeptuneHub",
                 "repo": "audiomuse-ai-plugin",
-                "stars": 150,
+                "stars": 151,
                 "topics": [
                   "audiomuse-ai",
                   "instant-mix",
@@ -977,11 +977,11 @@
                 "id": 699346173,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T16:23:50Z",
-                "open_issues": 19,
+                "last_commit": "2026-11-28T04:24:40Z",
+                "open_issues": 12,
                 "owner": "intro-skipper",
                 "repo": "intro-skipper",
-                "stars": 2972,
+                "stars": 2974,
                 "topics": [
                   "jellyfin",
                   "jellyfin-mediasegment-provider",
@@ -1006,7 +1006,7 @@
                 "open_issues": 31,
                 "owner": "CherryFloors",
                 "repo": "jellyfin-plugin-cinemamode",
-                "stars": 167,
+                "stars": 168,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1120,11 +1120,11 @@
                 "id": 1140554592,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:01:16Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-28T16:55:57Z",
+                "open_issues": 1,
                 "owner": "voc0der",
                 "repo": "jellyfin-plugin-transcode-guard",
-                "stars": 28,
+                "stars": 29,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1141,11 +1141,11 @@
                 "id": 583400611,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T22:23:45Z",
-                "open_issues": 4,
+                "last_commit": "2026-11-28T22:25:47Z",
+                "open_issues": 7,
                 "owner": "paoloantinori",
                 "repo": "jellyfin-alexa-plugin",
-                "stars": 26,
+                "stars": 27,
                 "topics": []
               },
               "first_seen": "2026-10-19T23:55:56.792Z"
@@ -1208,7 +1208,7 @@
                 "language": "C#",
                 "license": null,
                 "last_commit": "2026-11-21T12:11:57Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "SKProCH",
                 "repo": "JellyfinReplayGain",
                 "stars": 7,
@@ -1270,7 +1270,7 @@
                 "open_issues": 6,
                 "owner": "lostb1t",
                 "repo": "Gelato",
-                "stars": 896,
+                "stars": 897,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1321,7 +1321,7 @@
                 "open_issues": 24,
                 "owner": "vosmiic",
                 "repo": "jellyfin-ani-sync",
-                "stars": 516,
+                "stars": 517,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1338,11 +1338,11 @@
                 "id": 1152524572,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T16:26:26Z",
-                "open_issues": 24,
+                "last_commit": "2026-11-28T22:13:35Z",
+                "open_issues": 26,
                 "owner": "Moonfin-Client",
                 "repo": "Plugin",
-                "stars": 492,
+                "stars": 494,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1360,7 +1360,7 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-27T19:44:26Z",
-                "open_issues": 9,
+                "open_issues": 11,
                 "owner": "ShokoAnime",
                 "repo": "Shokofin",
                 "stars": 337,
@@ -1388,7 +1388,7 @@
                 "open_issues": 25,
                 "owner": "streamyfin",
                 "repo": "jellyfin-plugin-streamyfin",
-                "stars": 317,
+                "stars": 316,
                 "topics": [
                   "jellyfin",
                   "jellyfin-plugin"
@@ -1685,7 +1685,7 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-24T14:34:43Z",
-                "open_issues": 14,
+                "open_issues": 15,
                 "owner": "Sanidhya30",
                 "repo": "Jellyfin-Newsletter",
                 "stars": 127,
@@ -1828,7 +1828,7 @@
                 "open_issues": 43,
                 "owner": "ZL154",
                 "repo": "JellyfinSecurity",
-                "stars": 342,
+                "stars": 343,
                 "topics": [
                   "authentication",
                   "csharp",
@@ -2061,7 +2061,7 @@
                 "language": "C#",
                 "license": null,
                 "last_commit": "2026-11-25T21:08:11Z",
-                "open_issues": 3,
+                "open_issues": 2,
                 "owner": "firestaerter3",
                 "repo": "Jellyfin-Xtream-Library",
                 "stars": 107,
@@ -2277,6 +2277,48 @@
             },
             {
               "node_type": "item",
+              "title": "quality-gate",
+              "description": "Restricts each user to a resolution limit between 480p and 4K, checked against the file's actual video stream rather than its filename.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Jellyfin plugin that caps the video resolution each user can be served, from 480p to 4K, measured on the file's real video stream",
+                "homepage": "https://geiserx.github.io/quality-gate/",
+                "id": 1128182141,
+                "language": "C#",
+                "license": "GPL-3.0",
+                "last_commit": "2026-11-24T15:11:32Z",
+                "open_issues": 0,
+                "owner": "GeiserX",
+                "repo": "quality-gate",
+                "stars": 22,
+                "topics": [
+                  "4k",
+                  "720p",
+                  "access-control",
+                  "access-policy",
+                  "bandwidth",
+                  "docker",
+                  "homelab",
+                  "jellyfin",
+                  "jellyfin-plugin",
+                  "jellyfin-server",
+                  "media-management",
+                  "media-server",
+                  "media-versions",
+                  "multi-version",
+                  "quality-control",
+                  "self-hosted",
+                  "streaming",
+                  "transcoding",
+                  "user-management",
+                  "video"
+                ]
+              },
+              "first_seen": "2026-08-28T04:28:37.602Z"
+            },
+            {
+              "node_type": "item",
               "title": "smart-covers",
               "description": "Cover extraction for books, audiobooks, comics, magazines, and music libraries with online fallback via Open Library & Google Books.",
               "children": [],
@@ -2313,48 +2355,6 @@
                   "metadata",
                   "pdf",
                   "self-hosted"
-                ]
-              },
-              "first_seen": "2026-08-28T04:28:37.602Z"
-            },
-            {
-              "node_type": "item",
-              "title": "quality-gate",
-              "description": "Restricts each user to a resolution limit between 480p and 4K, checked against the file's actual video stream rather than its filename.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Jellyfin plugin that caps the video resolution each user can be served, from 480p to 4K, measured on the file's real video stream",
-                "homepage": "https://geiserx.github.io/quality-gate/",
-                "id": 1128182141,
-                "language": "C#",
-                "license": "GPL-3.0",
-                "last_commit": "2026-11-24T15:11:32Z",
-                "open_issues": 0,
-                "owner": "GeiserX",
-                "repo": "quality-gate",
-                "stars": 21,
-                "topics": [
-                  "4k",
-                  "720p",
-                  "access-control",
-                  "access-policy",
-                  "bandwidth",
-                  "docker",
-                  "homelab",
-                  "jellyfin",
-                  "jellyfin-plugin",
-                  "jellyfin-server",
-                  "media-management",
-                  "media-server",
-                  "media-versions",
-                  "multi-version",
-                  "quality-control",
-                  "self-hosted",
-                  "streaming",
-                  "transcoding",
-                  "user-management",
-                  "video"
                 ]
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -2520,7 +2520,7 @@
                 "open_issues": 11,
                 "owner": "ThePornDatabase",
                 "repo": "Jellyfin.Plugin.ThePornDB",
-                "stars": 592,
+                "stars": 593,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -2562,7 +2562,7 @@
                 "open_issues": 25,
                 "owner": "jwueller",
                 "repo": "jellyfin-plugin-onepace",
-                "stars": 160,
+                "stars": 161,
                 "topics": [
                   "jellyfin",
                   "jellyfin-plugin",
@@ -2654,7 +2654,7 @@
                 "language": "C#",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-27T02:09:14Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "ryandash",
                 "repo": "jellyfin-plugin-myanimelist",
                 "stars": 83,
@@ -2875,11 +2875,11 @@
                 "id": 751781457,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T07:09:21Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-28T17:33:43Z",
+                "open_issues": 2,
                 "owner": "fscorrupt",
                 "repo": "posterizarr",
-                "stars": 994,
+                "stars": 996,
                 "topics": [
                   "anime",
                   "artwork",
@@ -2996,7 +2996,7 @@
                 "open_issues": 0,
                 "owner": "eebette",
                 "repo": "jellyfin-tools",
-                "stars": 107,
+                "stars": 108,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -3136,11 +3136,11 @@
                 "id": 467856408,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:22:03Z",
+                "last_commit": "2026-11-28T11:10:18Z",
                 "open_issues": 406,
                 "owner": "seerr-team",
                 "repo": "seerr",
-                "stars": 13373,
+                "stars": 13380,
                 "topics": [
                   "docker",
                   "emby",
@@ -3200,10 +3200,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-24T14:56:13Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "giuseppe99barchetta",
                 "repo": "SuggestArr",
-                "stars": 1398,
+                "stars": 1399,
                 "topics": [
                   "automation",
                   "docker",
@@ -3512,7 +3512,7 @@
                 "open_issues": 192,
                 "owner": "CyferShepard",
                 "repo": "Jellystat",
-                "stars": 2520,
+                "stars": 2523,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -3529,11 +3529,11 @@
                 "id": 457795171,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:33:42Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-28T14:32:27Z",
+                "open_issues": 0,
                 "owner": "arabcoders",
                 "repo": "watchstate",
-                "stars": 1621,
+                "stars": 1622,
                 "topics": [
                   "backup",
                   "docker",
@@ -3586,7 +3586,7 @@
                 "open_issues": 129,
                 "owner": "fredrikburmester",
                 "repo": "streamystats",
-                "stars": 854,
+                "stars": 855,
                 "topics": [
                   "jellyfin",
                   "nextjs",
@@ -3612,7 +3612,7 @@
                 "open_issues": 12,
                 "owner": "Chaphasilor",
                 "repo": "jellyfin-rewind",
-                "stars": 377,
+                "stars": 376,
                 "topics": [
                   "arrowjs",
                   "jellyfin",
@@ -3762,7 +3762,7 @@
                 "id": 535751429,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T12:25:18Z",
+                "last_commit": "2026-11-28T11:48:07Z",
                 "open_issues": 98,
                 "owner": "wizarrrr",
                 "repo": "wizarr",
@@ -3795,7 +3795,7 @@
                 "open_issues": 45,
                 "owner": "hrfee",
                 "repo": "jfa-go",
-                "stars": 1194,
+                "stars": 1195,
                 "topics": [
                   "emby",
                   "jellyfin",
@@ -3913,7 +3913,7 @@
                 "open_issues": 116,
                 "owner": "jkwill87",
                 "repo": "mnamer",
-                "stars": 1178,
+                "stars": 1180,
                 "topics": [
                   "batch",
                   "cli",
@@ -4256,11 +4256,11 @@
                 "id": 1119837576,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-21T17:20:05Z",
+                "last_commit": "2026-11-28T17:16:37Z",
                 "open_issues": 4,
                 "owner": "enoch85",
                 "repo": "bazarr-jellyfin",
-                "stars": 201,
+                "stars": 202,
                 "topics": [
                   "bazarr",
                   "jellyfin",
@@ -4309,7 +4309,7 @@
                 "open_issues": 1,
                 "owner": "IDisposable",
                 "repo": "jellyfin-plugin-subtitleocr",
-                "stars": 18,
+                "stars": 19,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -4354,11 +4354,11 @@
                 "id": 989499651,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T21:43:01Z",
+                "last_commit": "2026-11-28T16:34:17Z",
                 "open_issues": 13,
                 "owner": "NeptuneHub",
                 "repo": "AudioMuse-AI",
-                "stars": 3016,
+                "stars": 3025,
                 "topics": [
                   "clap",
                   "docker",
@@ -4398,7 +4398,7 @@
                 "open_issues": 2,
                 "owner": "Themerr",
                 "repo": "Themerr",
-                "stars": 109,
+                "stars": 108,
                 "topics": [
                   "jellyfin",
                   "plex"
@@ -4422,7 +4422,7 @@
                 "open_issues": 6,
                 "owner": "orainlabs",
                 "repo": "jellytunes",
-                "stars": 37,
+                "stars": 38,
                 "topics": [
                   "desktop-app",
                   "electron",
@@ -4512,7 +4512,7 @@
                 "open_issues": 127,
                 "owner": "jmbannon",
                 "repo": "ytdl-sub",
-                "stars": 3048,
+                "stars": 3049,
                 "topics": [
                   "emby",
                   "jellyfin",
@@ -4654,11 +4654,11 @@
                 "id": 982647000,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T22:50:29Z",
+                "last_commit": "2026-11-28T22:04:33Z",
                 "open_issues": 1,
                 "owner": "Apps2Samsung",
                 "repo": "Apps2Samsung",
-                "stars": 2773,
+                "stars": 2781,
                 "topics": [
                   "android",
                   "android-app",
@@ -4696,11 +4696,11 @@
                 "id": 1105674960,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T23:33:20Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-28T23:18:12Z",
+                "open_issues": 9,
                 "owner": "connorgallopo",
                 "repo": "Tracearr",
-                "stars": 2750,
+                "stars": 2751,
                 "topics": [
                   "docker",
                   "emby",
@@ -4738,11 +4738,11 @@
                 "id": 1016794837,
                 "language": "Rust",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-27T15:37:37Z",
-                "open_issues": 35,
+                "last_commit": "2026-11-28T15:12:06Z",
+                "open_issues": 34,
                 "owner": "LLukas22",
                 "repo": "Jellyswarrm",
-                "stars": 984,
+                "stars": 985,
                 "topics": [
                   "jellyfin",
                   "media",
@@ -4763,7 +4763,7 @@
                 "id": 849573960,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T23:28:20Z",
+                "last_commit": "2026-11-29T01:17:30Z",
                 "open_issues": 9,
                 "owner": "dan-online",
                 "repo": "autopulse",
@@ -4790,7 +4790,7 @@
                 "id": 67309601,
                 "language": "Jinja",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T00:02:20Z",
+                "last_commit": "2026-11-28T21:40:37Z",
                 "open_issues": 0,
                 "owner": "nodiscc",
                 "repo": "xsrv",
@@ -4855,7 +4855,7 @@
                 "id": 1304435458,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:47:51Z",
+                "last_commit": "2026-11-28T23:03:03Z",
                 "open_issues": 4,
                 "owner": "JellyGlance",
                 "repo": "Server",
@@ -4968,11 +4968,11 @@
                 "id": 1205279424,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T13:47:03Z",
+                "last_commit": "2026-11-28T16:23:26Z",
                 "open_issues": 2,
                 "owner": "JellyPlugins",
                 "repo": "jellyfin-helper",
-                "stars": 71,
+                "stars": 72,
                 "topics": [
                   "arr-stack",
                   "backup",
@@ -5119,7 +5119,7 @@
                 "language": "TypeScript",
                 "license": "Zlib",
                 "last_commit": "2026-11-27T13:49:34Z",
-                "open_issues": 183,
+                "open_issues": 184,
                 "owner": "chrisbenincasa",
                 "repo": "tunarr",
                 "stars": 2753,
@@ -5186,7 +5186,7 @@
                 "open_issues": 34,
                 "owner": "BobHasNoSoul",
                 "repo": "jellyfin-mods",
-                "stars": 832,
+                "stars": 833,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -5207,7 +5207,7 @@
                 "open_issues": 57,
                 "owner": "ranaldsgift",
                 "repo": "KefinTweaks",
-                "stars": 803,
+                "stars": 805,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -5224,7 +5224,7 @@
                 "id": 1210100679,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-22T17:26:51Z",
+                "last_commit": "2026-11-28T23:29:18Z",
                 "open_issues": 11,
                 "owner": "TechSquidTV",
                 "repo": "Cliparr",
@@ -5437,10 +5437,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-25T15:12:51Z",
-            "open_issues": 298,
+            "open_issues": 303,
             "owner": "Dispatcharr",
             "repo": "Dispatcharr",
-            "stars": 4571,
+            "stars": 4572,
             "topics": []
           },
           "first_seen": "2026-08-28T04:28:37.602Z"
@@ -5482,7 +5482,7 @@
             "open_issues": 52,
             "owner": "LumePart",
             "repo": "Explo",
-            "stars": 2113,
+            "stars": 2114,
             "topics": [
               "airsonic",
               "emby",
@@ -5514,7 +5514,7 @@
             "open_issues": 10,
             "owner": "Threadfin",
             "repo": "Threadfin",
-            "stars": 1780,
+            "stars": 1784,
             "topics": [
               "hacktoberfest"
             ]
@@ -5534,10 +5534,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T16:42:34Z",
-            "open_issues": 34,
+            "open_issues": 35,
             "owner": "FoxxMD",
             "repo": "multi-scrobbler",
-            "stars": 1390,
+            "stars": 1396,
             "topics": [
               "apple-music",
               "deezer",
@@ -5633,10 +5633,10 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-23T00:19:59Z",
-                "open_issues": 105,
+                "open_issues": 108,
                 "owner": "Sonarr",
                 "repo": "Sonarr",
-                "stars": 17873,
+                "stars": 17885,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -5653,11 +5653,11 @@
                 "id": 77323220,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T05:06:00Z",
-                "open_issues": 826,
+                "last_commit": "2026-11-28T15:48:19Z",
+                "open_issues": 831,
                 "owner": "Radarr",
                 "repo": "Radarr",
-                "stars": 14899,
+                "stars": 14907,
                 "topics": [
                   "bittorrent",
                   "couchpotato",
@@ -5687,7 +5687,7 @@
                 "open_issues": 37,
                 "owner": "HaveAGitGat",
                 "repo": "Tdarr",
-                "stars": 4412,
+                "stars": 4415,
                 "topics": [
                   "audio",
                   "automation",
@@ -5711,11 +5711,11 @@
                 "id": 336108922,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:31:54Z",
+                "last_commit": "2026-11-28T20:09:52Z",
                 "open_issues": 7,
                 "owner": "recyclarr",
                 "repo": "recyclarr",
-                "stars": 2173,
+                "stars": 2177,
                 "topics": [
                   "cli",
                   "dotnet",
@@ -5769,7 +5769,7 @@
             "id": 838513175,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-18T12:09:26Z",
+            "last_commit": "2026-11-28T21:06:56Z",
             "open_issues": 0,
             "owner": "rix1337",
             "repo": "Quasarr",
@@ -5813,7 +5813,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:57:30.563Z",
+    "last_updated": "2026-11-29T01:39:42.193Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!",
@@ -5825,7 +5825,7 @@
       "open_issues": 103,
       "owner": "awesome-jellyfin",
       "repo": "awesome-jellyfin",
-      "stars": 9989,
+      "stars": 9995,
       "topics": [
         "awesome",
         "awesome-list",
