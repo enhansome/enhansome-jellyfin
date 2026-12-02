@@ -17,11 +17,11 @@
                 "id": 1009499810,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T16:23:49Z",
-                "open_issues": 19,
+                "last_commit": "2026-12-02T15:51:35Z",
+                "open_issues": 17,
                 "owner": "n00bcodr",
                 "repo": "Jellyfin-Enhanced",
-                "stars": 2099,
+                "stars": 2103,
                 "topics": [
                   "jellyfin",
                   "jellyfin-community-plugin",
@@ -68,10 +68,10 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-29T19:11:17Z",
-                "open_issues": 64,
+                "open_issues": 65,
                 "owner": "IAmParadox27",
                 "repo": "jellyfin-plugin-home-sections",
-                "stars": 564,
+                "stars": 565,
                 "topics": [
                   "dotnet",
                   "jellyfin",
@@ -93,10 +93,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-31T01:19:27Z",
-                "open_issues": 34,
+                "open_issues": 35,
                 "owner": "IAmParadox27",
                 "repo": "jellyfin-plugin-media-bar",
-                "stars": 522,
+                "stars": 526,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -117,7 +117,7 @@
                 "open_issues": 3,
                 "owner": "Namo2",
                 "repo": "InPlayerEpisodePreview",
-                "stars": 451,
+                "stars": 453,
                 "topics": [
                   "jellyfin",
                   "jellyfin-client",
@@ -147,7 +147,7 @@
                 "open_issues": 29,
                 "owner": "lachlandcp",
                 "repo": "jellyfin-editors-choice-plugin",
-                "stars": 210,
+                "stars": 211,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -168,7 +168,7 @@
                 "open_issues": 28,
                 "owner": "IAmParadox27",
                 "repo": "jellyfin-plugin-custom-tabs",
-                "stars": 210,
+                "stars": 211,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -189,7 +189,7 @@
                 "open_issues": 3,
                 "owner": "IAmParadox27",
                 "repo": "jellyfin-plugin-pages",
-                "stars": 195,
+                "stars": 196,
                 "topics": [
                   "dotnet",
                   "jellyfin",
@@ -214,7 +214,7 @@
                 "open_issues": 0,
                 "owner": "n00bcodr",
                 "repo": "Jellyfin-JavaScript-Injector",
-                "stars": 191,
+                "stars": 192,
                 "topics": [
                   "jellyfin",
                   "jellyfin-community-plugin",
@@ -240,7 +240,7 @@
                 "open_issues": 5,
                 "owner": "varunaditya-plus",
                 "repo": "SeerrFin",
-                "stars": 179,
+                "stars": 180,
                 "topics": [
                   "jellyfin",
                   "jellyfin-plugin",
@@ -248,6 +248,27 @@
                 ]
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Bonfire",
+              "description": "Adds per-user profiles with PINs and a \"Who's watching?\" screen, including profile sign-in from Android TV and other apps.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Profiles for Jellyfin. One account holds several people, each with their own watch history, library access and parental controls.",
+                "homepage": "https://ahouseofbards.github.io/Bonfire/",
+                "id": 1266529660,
+                "language": "C#",
+                "license": "MIT",
+                "last_commit": "2026-11-20T04:31:02Z",
+                "open_issues": 4,
+                "owner": "AHouseOfBards",
+                "repo": "Bonfire",
+                "stars": 161,
+                "topics": []
+              },
+              "first_seen": "2026-10-19T23:55:56.792Z"
             },
             {
               "node_type": "item",
@@ -275,27 +296,6 @@
             },
             {
               "node_type": "item",
-              "title": "Bonfire",
-              "description": "Adds per-user profiles with PINs and a \"Who's watching?\" screen, including profile sign-in from Android TV and other apps.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Profiles for Jellyfin. One account holds several people, each with their own watch history, library access and parental controls.",
-                "homepage": "https://ahouseofbards.github.io/Bonfire/",
-                "id": 1266529660,
-                "language": "C#",
-                "license": "MIT",
-                "last_commit": "2026-11-20T04:31:02Z",
-                "open_issues": 3,
-                "owner": "AHouseOfBards",
-                "repo": "Bonfire",
-                "stars": 155,
-                "topics": []
-              },
-              "first_seen": "2026-10-19T23:55:56.792Z"
-            },
-            {
-              "node_type": "item",
               "title": "jellyfin-plugin-collection-sections",
               "description": "Adds additional sections to for collections and playlists.",
               "children": [],
@@ -310,7 +310,7 @@
                 "open_issues": 18,
                 "owner": "IAmParadox27",
                 "repo": "jellyfin-plugin-collection-sections",
-                "stars": 124,
+                "stars": 125,
                 "topics": [
                   "dotnet",
                   "home-sections-plugin",
@@ -370,7 +370,7 @@
                 "open_issues": 19,
                 "owner": "ZL154",
                 "repo": "AchievementBadges_for_Jellyfin",
-                "stars": 90,
+                "stars": 92,
                 "topics": [
                   "achievements",
                   "csharp",
@@ -401,7 +401,7 @@
                 "open_issues": 2,
                 "owner": "Jellyfin-PG",
                 "repo": "JellyFrame",
-                "stars": 79,
+                "stars": 80,
                 "topics": []
               },
               "first_seen": "2026-10-19T23:55:56.792Z"
@@ -548,7 +548,7 @@
                 "open_issues": 1,
                 "owner": "Druidblack",
                 "repo": "Jellyfin.Plugin.ActorPlus",
-                "stars": 20,
+                "stars": 21,
                 "topics": [
                   "jellyfin",
                   "jellyfin-plugin"
@@ -700,7 +700,7 @@
                 "open_issues": 3,
                 "owner": "jyourstone",
                 "repo": "jellyfin-smartlists-plugin",
-                "stars": 412,
+                "stars": 414,
                 "topics": [
                   "collections-manager",
                   "dynamic-collections",
@@ -728,7 +728,7 @@
                 "open_issues": 17,
                 "owner": "KeksBombe",
                 "repo": "jellyfin-plugin-auto-collections",
-                "stars": 321,
+                "stars": 322,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -787,7 +787,7 @@
                 "open_issues": 12,
                 "owner": "lostb1t",
                 "repo": "jellyfin-plugin-collection-import",
-                "stars": 103,
+                "stars": 104,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -850,7 +850,7 @@
                 "open_issues": 1,
                 "owner": "IDisposable",
                 "repo": "jellyfin-plugin-mindthegaps",
-                "stars": 38,
+                "stars": 39,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -925,7 +925,7 @@
                 "open_issues": 0,
                 "owner": "neilmanfredit",
                 "repo": "wikiepisodeorder-jellyfin-plugin",
-                "stars": 9,
+                "stars": 10,
                 "topics": [
                   "episode-order",
                   "jellyfin",
@@ -981,7 +981,7 @@
                 "open_issues": 13,
                 "owner": "intro-skipper",
                 "repo": "intro-skipper",
-                "stars": 2980,
+                "stars": 2984,
                 "topics": [
                   "jellyfin",
                   "jellyfin-mediasegment-provider",
@@ -1027,7 +1027,7 @@
                 "open_issues": 1,
                 "owner": "TheIntroDB",
                 "repo": "jellyfin-plugin",
-                "stars": 139,
+                "stars": 140,
                 "topics": [
                   "jellyfin",
                   "jellyfin-plugin",
@@ -1074,7 +1074,7 @@
                 "open_issues": 13,
                 "owner": "jon4hz",
                 "repo": "jellyfin-plugin-jellysleep",
-                "stars": 75,
+                "stars": 76,
                 "topics": [
                   "jellyfin",
                   "jellyfin-plugin",
@@ -1096,10 +1096,10 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-01T21:46:35Z",
-                "open_issues": 12,
+                "open_issues": 14,
                 "owner": "jon4hz",
                 "repo": "jellyfin-plugin-discontinue-watching",
-                "stars": 50,
+                "stars": 51,
                 "topics": [
                   "continue-watching",
                   "discontinue-watching",
@@ -1141,7 +1141,7 @@
                 "id": 583400611,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T21:50:04Z",
+                "last_commit": "2026-12-02T13:42:18Z",
                 "open_issues": 2,
                 "owner": "paoloantinori",
                 "repo": "jellyfin-alexa-plugin",
@@ -1166,7 +1166,7 @@
                 "open_issues": 2,
                 "owner": "SloMR",
                 "repo": "jellyfin-plugin-dedupe-continue-watching",
-                "stars": 23,
+                "stars": 24,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1270,7 +1270,7 @@
                 "open_issues": 3,
                 "owner": "lostb1t",
                 "repo": "Gelato",
-                "stars": 900,
+                "stars": 899,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1317,11 +1317,11 @@
                 "id": 443748162,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-10-27T19:37:29Z",
-                "open_issues": 25,
+                "last_commit": "2026-12-01T19:35:11Z",
+                "open_issues": 24,
                 "owner": "vosmiic",
                 "repo": "jellyfin-ani-sync",
-                "stars": 518,
+                "stars": 520,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1338,11 +1338,11 @@
                 "id": 1152524572,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T02:32:00Z",
-                "open_issues": 18,
+                "last_commit": "2026-12-02T05:02:39Z",
+                "open_issues": 28,
                 "owner": "Moonfin-Client",
                 "repo": "Plugin",
-                "stars": 499,
+                "stars": 502,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1384,14 +1384,15 @@
                 "id": 845424503,
                 "language": "JavaScript",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-26T18:29:04Z",
-                "open_issues": 25,
+                "last_commit": "2026-12-01T19:10:19Z",
+                "open_issues": 27,
                 "owner": "streamyfin",
                 "repo": "jellyfin-plugin-streamyfin",
                 "stars": 318,
                 "topics": [
                   "jellyfin",
-                  "jellyfin-plugin"
+                  "jellyfin-plugin",
+                  "jellyfin-web"
                 ]
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1409,10 +1410,10 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-07T19:16:49Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "lyarenei",
                 "repo": "jellyfin-plugin-listenbrainz",
-                "stars": 228,
+                "stars": 229,
                 "topics": [
                   "jellyfin",
                   "jellyfin-plugin",
@@ -1437,7 +1438,7 @@
                 "open_issues": 13,
                 "owner": "luall0",
                 "repo": "jellynext",
-                "stars": 164,
+                "stars": 166,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1532,8 +1533,8 @@
                 "id": 1048323755,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-08-05T20:08:42Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-02T09:57:11Z",
+                "open_issues": 0,
                 "owner": "Gizmo091",
                 "repo": "jellyfin-plugin-letterboxd-sync",
                 "stars": 64,
@@ -1824,11 +1825,11 @@
                 "id": 1209740432,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-23T06:23:04Z",
-                "open_issues": 43,
+                "last_commit": "2026-12-01T22:51:24Z",
+                "open_issues": 36,
                 "owner": "ZL154",
                 "repo": "JellyfinSecurity",
-                "stars": 346,
+                "stars": 348,
                 "topics": [
                   "authentication",
                   "csharp",
@@ -1865,7 +1866,7 @@
                 "open_issues": 65,
                 "owner": "jellyfin",
                 "repo": "jellyfin-plugin-ldapauth",
-                "stars": 231,
+                "stars": 232,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -1996,7 +1997,7 @@
                 "open_issues": 1,
                 "owner": "n00bcodr",
                 "repo": "JellyfinTweaks",
-                "stars": 145,
+                "stars": 146,
                 "topics": [
                   "jellyfin",
                   "jellyfin-community-plugin",
@@ -2018,7 +2019,7 @@
                 "id": 1110874237,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-24T16:27:01Z",
+                "last_commit": "2026-12-01T12:49:44Z",
                 "open_issues": 0,
                 "owner": "GeiserX",
                 "repo": "whisper-subs",
@@ -2060,11 +2061,11 @@
                 "id": 1146633693,
                 "language": "C#",
                 "license": null,
-                "last_commit": "2026-12-01T01:09:12Z",
+                "last_commit": "2026-12-01T17:58:02Z",
                 "open_issues": 4,
                 "owner": "firestaerter3",
                 "repo": "Jellyfin-Xtream-Library",
-                "stars": 108,
+                "stars": 109,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -2124,10 +2125,10 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-20T15:22:02Z",
-                "open_issues": 13,
+                "open_issues": 14,
                 "owner": "CatNoir2006",
                 "repo": "jellyfin-plugin-MediathekViewDL",
-                "stars": 97,
+                "stars": 99,
                 "topics": [
                   "jellyfin",
                   "jellyfin-plugin"
@@ -2172,7 +2173,7 @@
                 "open_issues": 0,
                 "owner": "jyourstone",
                 "repo": "jellyfin-musictags-plugin",
-                "stars": 65,
+                "stars": 64,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -2222,7 +2223,7 @@
                 "open_issues": 4,
                 "owner": "lennykean",
                 "repo": "jellyfin-powertoys",
-                "stars": 59,
+                "stars": 60,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -2287,7 +2288,7 @@
                 "id": 1128182141,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T06:48:06Z",
+                "last_commit": "2026-12-01T12:49:08Z",
                 "open_issues": 0,
                 "owner": "GeiserX",
                 "repo": "quality-gate",
@@ -2329,8 +2330,8 @@
                 "id": 1167556867,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T08:02:44Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T09:42:25Z",
+                "open_issues": 0,
                 "owner": "GeiserX",
                 "repo": "smart-covers",
                 "stars": 22,
@@ -2499,7 +2500,7 @@
                 "open_issues": 43,
                 "owner": "ankenyr",
                 "repo": "jellyfin-youtube-metadata-plugin",
-                "stars": 801,
+                "stars": 802,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -2653,7 +2654,7 @@
                 "id": 847077848,
                 "language": "C#",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T18:43:55Z",
+                "last_commit": "2026-12-02T02:37:39Z",
                 "open_issues": 3,
                 "owner": "ryandash",
                 "repo": "jellyfin-plugin-myanimelist",
@@ -2754,8 +2755,33 @@
                 "open_issues": 0,
                 "owner": "FizzyMUC",
                 "repo": "jellyfin-oscars-plugin",
-                "stars": 23,
+                "stars": 24,
                 "topics": []
+              },
+              "first_seen": "2026-08-28T04:28:37.602Z"
+            },
+            {
+              "node_type": "item",
+              "title": "jellyfin-plugin-justwatch",
+              "description": "Adds JustWatch external IDs and streaming-provider deep-links to movies, series, seasons, and episodes.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Jellyfin plugin that adds JustWatch external IDs and clickable deep-links to movies, series, seasons, and episodes - plus an opt-in task to auto-resolve them via JustWatch's API.",
+                "homepage": null,
+                "id": 1270797682,
+                "language": "C#",
+                "license": "MIT",
+                "last_commit": "2026-11-17T03:35:03Z",
+                "open_issues": 3,
+                "owner": "IDisposable",
+                "repo": "jellyfin-plugin-justwatch",
+                "stars": 15,
+                "topics": [
+                  "jellyfin",
+                  "jellyfin-plugin",
+                  "justwatch-api"
+                ]
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
             },
@@ -2806,31 +2832,6 @@
             },
             {
               "node_type": "item",
-              "title": "jellyfin-plugin-justwatch",
-              "description": "Adds JustWatch external IDs and streaming-provider deep-links to movies, series, seasons, and episodes.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Jellyfin plugin that adds JustWatch external IDs and clickable deep-links to movies, series, seasons, and episodes - plus an opt-in task to auto-resolve them via JustWatch's API.",
-                "homepage": null,
-                "id": 1270797682,
-                "language": "C#",
-                "license": "MIT",
-                "last_commit": "2026-11-17T03:35:03Z",
-                "open_issues": 3,
-                "owner": "IDisposable",
-                "repo": "jellyfin-plugin-justwatch",
-                "stars": 14,
-                "topics": [
-                  "jellyfin",
-                  "jellyfin-plugin",
-                  "justwatch-api"
-                ]
-              },
-              "first_seen": "2026-08-28T04:28:37.602Z"
-            },
-            {
-              "node_type": "item",
               "title": "Jellyfin.Plugin.Allocine",
               "description": "Displays Allociné press and audience ratings alongside Jellyfin's existing ratings.",
               "children": [],
@@ -2875,11 +2876,11 @@
                 "id": 751781457,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T09:33:19Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-02T13:12:10Z",
+                "open_issues": 2,
                 "owner": "fscorrupt",
                 "repo": "posterizarr",
-                "stars": 997,
+                "stars": 996,
                 "topics": [
                   "anime",
                   "artwork",
@@ -3136,11 +3137,11 @@
                 "id": 467856408,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T03:17:42Z",
-                "open_issues": 408,
+                "last_commit": "2026-12-02T01:05:23Z",
+                "open_issues": 411,
                 "owner": "seerr-team",
                 "repo": "seerr",
-                "stars": 13397,
+                "stars": 13400,
                 "topics": [
                   "docker",
                   "emby",
@@ -3172,7 +3173,7 @@
                 "open_issues": 42,
                 "owner": "aleksilassila",
                 "repo": "reiverr",
-                "stars": 2357,
+                "stars": 2358,
                 "topics": [
                   "arr",
                   "jellyfin",
@@ -3199,11 +3200,11 @@
                 "id": 872358547,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T10:35:12Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-02T08:48:59Z",
+                "open_issues": 2,
                 "owner": "giuseppe99barchetta",
                 "repo": "SuggestArr",
-                "stars": 1402,
+                "stars": 1403,
                 "topics": [
                   "automation",
                   "docker",
@@ -3236,11 +3237,11 @@
                 "id": 1123294669,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T12:08:26Z",
+                "last_commit": "2026-12-02T08:18:07Z",
                 "open_issues": 8,
                 "owner": "jakobbjelver",
                 "repo": "messer-swipe",
-                "stars": 800,
+                "stars": 801,
                 "topics": [
                   "jellyfin",
                   "nextjs",
@@ -3268,7 +3269,7 @@
                 "open_issues": 44,
                 "owner": "markbeep",
                 "repo": "AudioBookRequest",
-                "stars": 727,
+                "stars": 728,
                 "topics": [
                   "audiobook",
                   "audiobookshelf",
@@ -3509,10 +3510,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-09-26T19:26:58Z",
-                "open_issues": 192,
+                "open_issues": 194,
                 "owner": "CyferShepard",
                 "repo": "Jellystat",
-                "stars": 2524,
+                "stars": 2526,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -3529,11 +3530,11 @@
                 "id": 457795171,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-28T14:32:27Z",
+                "last_commit": "2026-12-02T15:07:00Z",
                 "open_issues": 0,
                 "owner": "arabcoders",
                 "repo": "watchstate",
-                "stars": 1622,
+                "stars": 1623,
                 "topics": [
                   "backup",
                   "docker",
@@ -3561,11 +3562,11 @@
                 "id": 494873610,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T21:44:24Z",
-                "open_issues": 38,
+                "last_commit": "2026-12-01T21:22:05Z",
+                "open_issues": 37,
                 "owner": "luigi311",
                 "repo": "JellyPlex-Watched",
-                "stars": 1067,
+                "stars": 1068,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -3639,8 +3640,8 @@
                 "id": 1317888175,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:36:17Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-01T18:44:26Z",
+                "open_issues": 1,
                 "owner": "themartz90",
                 "repo": "jellydash",
                 "stars": 131,
@@ -3675,8 +3676,8 @@
                 "id": 1254690927,
                 "language": "JavaScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T17:57:23Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-02T12:23:26Z",
+                "open_issues": 0,
                 "owner": "Lasikiewicz",
                 "repo": "plekt",
                 "stars": 72,
@@ -3762,11 +3763,11 @@
                 "id": 535751429,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T13:43:07Z",
-                "open_issues": 98,
+                "last_commit": "2026-12-02T13:55:43Z",
+                "open_issues": 96,
                 "owner": "wizarrrr",
                 "repo": "wizarr",
-                "stars": 3296,
+                "stars": 3295,
                 "topics": [
                   "emby",
                   "inviter",
@@ -3795,7 +3796,7 @@
                 "open_issues": 45,
                 "owner": "hrfee",
                 "repo": "jfa-go",
-                "stars": 1195,
+                "stars": 1196,
                 "topics": [
                   "emby",
                   "jellyfin",
@@ -3913,7 +3914,7 @@
                 "open_issues": 117,
                 "owner": "jkwill87",
                 "repo": "mnamer",
-                "stars": 1180,
+                "stars": 1182,
                 "topics": [
                   "batch",
                   "cli",
@@ -3943,7 +3944,7 @@
                 "open_issues": 45,
                 "owner": "sureshfizzy",
                 "repo": "CineSync",
-                "stars": 373,
+                "stars": 372,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -3961,7 +3962,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-26T18:30:03Z",
-                "open_issues": 40,
+                "open_issues": 39,
                 "owner": "ghomasHudson",
                 "repo": "Jellyfin-Auto-Collections",
                 "stars": 289,
@@ -3993,7 +3994,7 @@
                 "open_issues": 40,
                 "owner": "jon4hz",
                 "repo": "jellysweep",
-                "stars": 261,
+                "stars": 262,
                 "topics": [
                   "cleanup",
                   "cleanup-tool",
@@ -4207,10 +4208,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-30T13:17:31Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "McCloudS",
                 "repo": "subgen",
-                "stars": 1525,
+                "stars": 1529,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -4354,11 +4355,11 @@
                 "id": 989499651,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T19:09:37Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-02T14:43:48Z",
+                "open_issues": 12,
                 "owner": "NeptuneHub",
                 "repo": "AudioMuse-AI",
-                "stars": 3040,
+                "stars": 3052,
                 "topics": [
                   "clap",
                   "docker",
@@ -4398,7 +4399,7 @@
                 "open_issues": 2,
                 "owner": "Themerr",
                 "repo": "Themerr",
-                "stars": 109,
+                "stars": 110,
                 "topics": [
                   "jellyfin",
                   "plex"
@@ -4474,7 +4475,7 @@
                 "open_issues": 0,
                 "owner": "Druidblack",
                 "repo": "MusicBrainz-UserScripts",
-                "stars": 15,
+                "stars": 16,
                 "topics": [
                   "harmony",
                   "jellyfin",
@@ -4575,8 +4576,8 @@
                 "id": 768813127,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-16T15:55:49Z",
-                "open_issues": 20,
+                "last_commit": "2026-12-02T15:54:37Z",
+                "open_issues": 13,
                 "owner": "nandyalu",
                 "repo": "trailarr",
                 "stars": 491,
@@ -4654,11 +4655,11 @@
                 "id": 982647000,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T05:08:06Z",
+                "last_commit": "2026-12-02T16:08:09Z",
                 "open_issues": 1,
                 "owner": "Apps2Samsung",
                 "repo": "Apps2Samsung",
-                "stars": 2808,
+                "stars": 2829,
                 "topics": [
                   "android",
                   "android-app",
@@ -4696,11 +4697,11 @@
                 "id": 1105674960,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-01T07:02:47Z",
+                "last_commit": "2026-12-02T03:31:14Z",
                 "open_issues": 9,
                 "owner": "connorgallopo",
                 "repo": "Tracearr",
-                "stars": 2757,
+                "stars": 2759,
                 "topics": [
                   "docker",
                   "emby",
@@ -4738,8 +4739,8 @@
                 "id": 1016794837,
                 "language": "Rust",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T16:03:39Z",
-                "open_issues": 35,
+                "last_commit": "2026-12-02T16:16:43Z",
+                "open_issues": 37,
                 "owner": "LLukas22",
                 "repo": "Jellyswarrm",
                 "stars": 987,
@@ -4855,11 +4856,11 @@
                 "id": 1304435458,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T20:44:53Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-02T12:49:16Z",
+                "open_issues": 29,
                 "owner": "JellyGlance",
                 "repo": "Server",
-                "stars": 143,
+                "stars": 144,
                 "topics": [
                   "analytics",
                   "bazarr",
@@ -4946,7 +4947,7 @@
                 "open_issues": 3,
                 "owner": "Sveske-Juice",
                 "repo": "declarative-jellyfin",
-                "stars": 95,
+                "stars": 96,
                 "topics": [
                   "flake",
                   "jellyfin",
@@ -4968,8 +4969,8 @@
                 "id": 1205279424,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T09:21:04Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-02T15:58:00Z",
+                "open_issues": 4,
                 "owner": "JellyPlugins",
                 "repo": "jellyfin-helper",
                 "stars": 72,
@@ -5035,7 +5036,7 @@
                 "id": 952758350,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-24T14:49:23Z",
+                "last_commit": "2026-12-01T12:51:50Z",
                 "open_issues": 0,
                 "owner": "GeiserX",
                 "repo": "quality-gate-encoder",
@@ -5081,7 +5082,7 @@
                 "open_issues": 0,
                 "owner": "jaldertech",
                 "repo": "adrg",
-                "stars": 13,
+                "stars": 12,
                 "topics": [
                   "automation",
                   "cgroupv2",
@@ -5118,11 +5119,11 @@
                 "id": 745191044,
                 "language": "TypeScript",
                 "license": "Zlib",
-                "last_commit": "2026-12-01T02:32:47Z",
-                "open_issues": 193,
+                "last_commit": "2026-12-02T12:52:22Z",
+                "open_issues": 183,
                 "owner": "chrisbenincasa",
                 "repo": "tunarr",
-                "stars": 2764,
+                "stars": 2765,
                 "topics": [
                   "emby",
                   "ffmpeg",
@@ -5154,7 +5155,7 @@
                 "open_issues": 2,
                 "owner": "kjtsune",
                 "repo": "embyToLocalPlayer",
-                "stars": 1469,
+                "stars": 1470,
                 "topics": [
                   "bangumi",
                   "emby",
@@ -5186,7 +5187,7 @@
                 "open_issues": 34,
                 "owner": "BobHasNoSoul",
                 "repo": "jellyfin-mods",
-                "stars": 833,
+                "stars": 834,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -5207,7 +5208,7 @@
                 "open_issues": 57,
                 "owner": "ranaldsgift",
                 "repo": "KefinTweaks",
-                "stars": 808,
+                "stars": 811,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -5253,7 +5254,7 @@
                 "id": 893137890,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T00:53:47Z",
+                "last_commit": "2026-12-01T12:17:22Z",
                 "open_issues": 25,
                 "owner": "arnolicious",
                 "repo": "jelly-clipper",
@@ -5436,11 +5437,11 @@
             "id": 934959044,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T18:11:23Z",
+            "last_commit": "2026-12-02T14:11:20Z",
             "open_issues": 294,
             "owner": "Dispatcharr",
             "repo": "Dispatcharr",
-            "stars": 4587,
+            "stars": 4592,
             "topics": []
           },
           "first_seen": "2026-08-28T04:28:37.602Z"
@@ -5457,11 +5458,11 @@
             "id": 337278770,
             "language": "C#",
             "license": "Zlib",
-            "last_commit": "2026-11-25T22:50:09Z",
+            "last_commit": "2026-12-02T15:31:46Z",
             "open_issues": 0,
             "owner": "ErsatzTV",
             "repo": "legacy",
-            "stars": 3054,
+            "stars": 3055,
             "topics": []
           },
           "first_seen": "2026-08-28T04:28:37.602Z"
@@ -5478,11 +5479,11 @@
             "id": 716998174,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-10-31T20:41:01Z",
-            "open_issues": 52,
+            "last_commit": "2026-12-01T15:56:15Z",
+            "open_issues": 51,
             "owner": "LumePart",
             "repo": "Explo",
-            "stars": 2120,
+            "stars": 2122,
             "topics": [
               "airsonic",
               "emby",
@@ -5534,10 +5535,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-30T16:27:00Z",
-            "open_issues": 36,
+            "open_issues": 37,
             "owner": "FoxxMD",
             "repo": "multi-scrobbler",
-            "stars": 1403,
+            "stars": 1406,
             "topics": [
               "apple-music",
               "deezer",
@@ -5633,10 +5634,10 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T00:20:24Z",
-                "open_issues": 109,
+                "open_issues": 111,
                 "owner": "Sonarr",
                 "repo": "Sonarr",
-                "stars": 17910,
+                "stars": 17924,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:28:37.602Z"
@@ -5654,10 +5655,10 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T19:19:56Z",
-                "open_issues": 827,
+                "open_issues": 832,
                 "owner": "Radarr",
                 "repo": "Radarr",
-                "stars": 14924,
+                "stars": 14933,
                 "topics": [
                   "bittorrent",
                   "couchpotato",
@@ -5683,11 +5684,11 @@
                 "id": 208294915,
                 "language": "Makefile",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T17:33:42Z",
+                "last_commit": "2026-12-02T08:06:34Z",
                 "open_issues": 38,
                 "owner": "HaveAGitGat",
                 "repo": "Tdarr",
-                "stars": 4419,
+                "stars": 4421,
                 "topics": [
                   "audio",
                   "automation",
@@ -5711,11 +5712,11 @@
                 "id": 336108922,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-12-01T01:46:11Z",
-                "open_issues": 9,
+                "last_commit": "2026-12-02T13:36:47Z",
+                "open_issues": 12,
                 "owner": "recyclarr",
                 "repo": "recyclarr",
-                "stars": 2179,
+                "stars": 2181,
                 "topics": [
                   "cli",
                   "dotnet",
@@ -5769,7 +5770,7 @@
             "id": 838513175,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T21:06:56Z",
+            "last_commit": "2026-12-01T13:32:40Z",
             "open_issues": 0,
             "owner": "rix1337",
             "repo": "Quasarr",
@@ -5813,7 +5814,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:35:09.050Z",
+    "last_updated": "2026-12-02T16:25:39.085Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!",
@@ -5821,11 +5822,11 @@
       "id": 536260952,
       "language": "Go Template",
       "license": "CC0-1.0",
-      "last_commit": "2026-11-27T14:38:49Z",
-      "open_issues": 108,
+      "last_commit": "2026-12-01T09:50:13Z",
+      "open_issues": 109,
       "owner": "awesome-jellyfin",
       "repo": "awesome-jellyfin",
-      "stars": 10016,
+      "stars": 10027,
       "topics": [
         "awesome",
         "awesome-list",
